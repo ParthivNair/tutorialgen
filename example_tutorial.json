@@ -1,0 +1,49 @@
+{
+  "title": "Understanding a Simple Express Server",
+  "files": {
+    "server.js": "const express = require('express');\nconst app = express();\nconst PORT = 3000;\n\n// Middleware for JSON parsing\napp.use(express.json());\n\n// Root route\napp.get('/', (req, res) => {\n  res.json({ message: 'Welcome to the API' });\n});\n\n// Users endpoint\napp.get('/users', (req, res) => {\n  const users = [\n    { id: 1, name: 'Alice' },\n    { id: 2, name: 'Bob' }\n  ];\n  res.json(users);\n});\n\n// Start server\napp.listen(PORT, () => {\n  console.log(`Server running on port ${PORT}`);\n});",
+    "package.json": "{\n  \"name\": \"simple-api\",\n  \"version\": \"1.0.0\",\n  \"main\": \"server.js\",\n  \"scripts\": {\n    \"start\": \"node server.js\"\n  },\n  \"dependencies\": {\n    \"express\": \"^4.18.2\"\n  }\n}"
+  },
+  "steps": [
+    {
+      "text": "Welcome! Let's explore this Express.js server. First, we import Express and create our application instance. This is the foundation of any Express app.",
+      "highlight": {
+        "file": "server.js",
+        "lines": [1, 2, 3]
+      },
+      "animation": "character_talk"
+    },
+    {
+      "text": "Here we set up middleware. The express.json() middleware automatically parses incoming JSON request bodies, making it easy to work with API data.",
+      "highlight": {
+        "file": "server.js",
+        "lines": [5, 6]
+      },
+      "animation": "whiteboard_arrow"
+    },
+    {
+      "text": "This is our root route handler. When someone visits '/', they receive a JSON welcome message. The arrow function takes request and response objects.",
+      "highlight": {
+        "file": "server.js",
+        "lines": [8, 9, 10, 11]
+      },
+      "animation": "character_point"
+    },
+    {
+      "text": "The /users endpoint demonstrates returning data. In a real app, this would fetch from a database. Here we return a simple array of user objects.",
+      "highlight": {
+        "file": "server.js",
+        "lines": [13, 14, 15, 16, 17, 18, 19, 20]
+      },
+      "animation": "code_zoom"
+    },
+    {
+      "text": "Finally, we start the server with app.listen(). It binds to port 3000 and logs a confirmation message. Your API is now ready to receive requests!",
+      "highlight": {
+        "file": "server.js",
+        "lines": [22, 23, 24, 25]
+      },
+      "animation": "character_talk"
+    }
+  ]
+}

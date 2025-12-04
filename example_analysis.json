@@ -1,0 +1,54 @@
+{
+  "repo_name": "simple-express-api",
+  "repo_summary": "A simple Express.js REST API demonstrating basic server setup, routing, and middleware patterns.",
+  "language": "javascript",
+  "files": {
+    "server.js": "const express = require('express');\nconst app = express();\n...",
+    "package.json": "{\n  \"name\": \"simple-api\",\n  ..."
+  },
+  "topics": [
+    {
+      "id": "server_setup",
+      "label": "Server Setup & Initialization",
+      "description": "How the Express application is created and configured",
+      "category": "concept",
+      "relevantFiles": ["server.js"]
+    },
+    {
+      "id": "middleware",
+      "label": "Middleware Pattern",
+      "description": "Understanding app.use() and request processing pipeline",
+      "category": "concept",
+      "relevantFiles": ["server.js"]
+    },
+    {
+      "id": "routing",
+      "label": "Route Handlers",
+      "description": "Defining endpoints and handling HTTP requests",
+      "category": "function",
+      "relevantFiles": ["server.js"]
+    },
+    {
+      "id": "json_response",
+      "label": "JSON Responses",
+      "description": "Sending structured data back to clients",
+      "category": "concept",
+      "relevantFiles": ["server.js"]
+    },
+    {
+      "id": "server_file",
+      "label": "server.js",
+      "description": "Main application file containing all server logic",
+      "category": "file",
+      "relevantFiles": ["server.js"]
+    },
+    {
+      "id": "package_config",
+      "label": "Package Configuration",
+      "description": "Dependencies and npm scripts setup",
+      "category": "file",
+      "relevantFiles": ["package.json"]
+    }
+  ]
+}
+
